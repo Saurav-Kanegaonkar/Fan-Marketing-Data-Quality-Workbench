@@ -1,0 +1,3 @@
+Synthetic workbench summary
+Top segment/channel: Local Loyalist / sms ($7,224)
+Duplicate event IDs: 3

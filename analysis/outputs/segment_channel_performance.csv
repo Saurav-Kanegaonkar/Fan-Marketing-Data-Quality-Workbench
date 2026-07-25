@@ -1,0 +1,16 @@
+segment,channel,audience,delivered,clicks,conversions,revenue_usd,ctr_pct,conversion_pct
+Local Loyalist,sms,211,199,58,29,7224.0,29.1,13.7
+New Digital,email,189,179,52,27,6452.0,29.1,14.3
+Premium Experience,sms,177,167,46,23,5793.0,27.5,13.0
+New Digital,sms,141,133,38,20,5120.0,28.6,14.2
+Premium Experience,email,143,134,38,20,4820.0,28.4,14.0
+Local Loyalist,email,125,117,34,18,4598.0,29.1,14.4
+New Digital,push,121,114,35,17,4122.0,30.7,14.0
+Local Loyalist,push,115,108,32,16,4006.0,29.6,13.9
+Premium Experience,push,133,125,34,16,4006.0,27.2,12.0
+Family Planner,email,187,176,48,0,0.0,27.3,0.0
+Family Planner,push,201,189,54,0,0.0,28.6,0.0
+Family Planner,sms,130,121,36,0,0.0,29.8,0.0
+Lapsed,email,137,129,37,0,0.0,28.7,0.0
+Lapsed,push,198,187,52,0,0.0,27.8,0.0
+Lapsed,sms,117,110,30,0,0.0,27.3,0.0

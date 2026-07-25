@@ -1,0 +1,37 @@
+campaign_id,send_date,channel,offer,target_segment,holdout_pct,planned_audience
+C001,2026-01-06,email,Ticket interest,Family Planner,10,67
+C002,2026-01-09,sms,Seat upgrade,Premium Experience,10,54
+C003,2026-01-12,push,Event reminder,Lapsed,10,71
+C004,2026-01-15,email,Ticket interest,New Digital,10,58
+C005,2026-01-18,sms,Seat upgrade,Local Loyalist,10,75
+C006,2026-01-21,push,Event reminder,Family Planner,10,62
+C007,2026-02-24,email,Ticket interest,Premium Experience,10,79
+C008,2026-02-03,sms,Seat upgrade,Lapsed,10,66
+C009,2026-02-06,push,Event reminder,New Digital,10,53
+C010,2026-02-09,email,Ticket interest,Local Loyalist,10,70
+C011,2026-02-12,sms,Seat upgrade,Family Planner,10,57
+C012,2026-02-15,push,Event reminder,Premium Experience,10,74
+C013,2026-03-18,email,Ticket interest,Lapsed,10,61
+C014,2026-03-21,sms,Seat upgrade,New Digital,10,78
+C015,2026-03-24,push,Event reminder,Local Loyalist,10,65
+C016,2026-03-03,email,Ticket interest,Family Planner,10,52
+C017,2026-03-06,sms,Seat upgrade,Premium Experience,10,69
+C018,2026-03-09,push,Event reminder,Lapsed,10,56
+C019,2026-04-12,email,Ticket interest,New Digital,10,73
+C020,2026-04-15,sms,Seat upgrade,Local Loyalist,10,60
+C021,2026-04-18,push,Event reminder,Family Planner,10,77
+C022,2026-04-21,email,Ticket interest,Premium Experience,10,64
+C023,2026-04-24,sms,Seat upgrade,Lapsed,10,51
+C024,2026-04-03,push,Event reminder,New Digital,10,68
+C025,2026-05-06,email,Ticket interest,Local Loyalist,10,55
+C026,2026-05-09,sms,Seat upgrade,Family Planner,10,72
+C027,2026-05-12,push,Event reminder,Premium Experience,10,59
+C028,2026-05-15,email,Ticket interest,Lapsed,10,76
+C029,2026-05-18,sms,Seat upgrade,New Digital,10,63
+C030,2026-05-21,push,Event reminder,Local Loyalist,10,50
+C031,2026-06-24,email,Ticket interest,Family Planner,10,67
+C032,2026-06-03,sms,Seat upgrade,Premium Experience,10,54
+C033,2026-06-06,push,Event reminder,Lapsed,10,71
+C034,2026-06-09,email,Ticket interest,New Digital,10,58
+C035,2026-06-12,sms,Seat upgrade,Local Loyalist,10,75
+C036,2026-06-15,push,Event reminder,Family Planner,10,62

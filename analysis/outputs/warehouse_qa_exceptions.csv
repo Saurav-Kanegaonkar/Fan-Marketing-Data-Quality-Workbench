@@ -1,0 +1,4 @@
+check,exception_count,recommended_control
+duplicate_engagement_ids,3,Block downstream attribution until de-duplicated.
+suppressed_fans_with_channel_opt_in,32,Resolve suppression precedence before audience export.
+unknown_event_check_ins,44,Exclude from value scoring pending reconciliation.
